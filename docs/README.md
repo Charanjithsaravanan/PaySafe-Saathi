@@ -250,6 +250,9 @@ The build produces the standard Flutter output and an app-named copy:
 - `app/build/app/outputs/flutter-apk/app-release.apk`
 - `app/build/app/outputs/flutter-apk/PaySafe-Saathi.apk`
 
+The published APK is also checked in at
+[`releases/PaySafe-Saathi.apk`](../releases/PaySafe-Saathi.apk) and attached to
+the GitHub Release. It is about 65 MB and increases the repository clone size.
 The installed launcher label is **PaySafe Saathi**. Install from the `app/`
 directory on a connected Android device with:
 

@@ -64,8 +64,9 @@ flutter build apk --release
 ```
 
 The build produces `app/build/app/outputs/flutter-apk/PaySafe-Saathi.apk`.
-The APK is distributed as a GitHub Release asset and is intentionally excluded
-from the source repository.
+The published build is also available at
+[`releases/PaySafe-Saathi.apk`](releases/PaySafe-Saathi.apk) and as a GitHub
+Release asset.
 
 ## Documentation
 
