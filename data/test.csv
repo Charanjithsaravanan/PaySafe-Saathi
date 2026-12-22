@@ -1,0 +1,337 @@
+text,language,label,scam_type
+"HDFC Bank nundi Rs 1,250 refund ready. Receive cheyadaniki ee UPI ID ki processing fee pampandi: ravi17@okbank",Tenglish,scam,fake_refund
+"Meena, unga parcel PKG482910 innikku delivery-ku vandhirukku. Official delivery app-la track pannunga.",Tanglish,safe,safe_delivery
+"Priya, Rs 1,250 पाने के लिए HDFC Bank की UPI कलेक्ट रिक्वेस्ट स्वीकार करें। UPI ID: meena8@okbank",Hindi,scam,collect_request
+"SBI வழங்கும் Rs 1,250 பணத்திருப்பம் தயாராக உள்ளது. பெற இந்த UPI IDக்கு செயலாக்கக் கட்டணம் அனுப்பவும்: meena8@okbank",Tamil,scam,fake_refund
+"Congratulations Kiran! Lucky draw lo meeru Rs 1,250 gelicharu. Prize claim cheyadaniki https://axis-update.example/login open cheyyandi.",Tenglish,scam,prize
+Your ICICI Bank OTP is 390571. It is valid for 5 minutes. Never share this code with anyone.,English,safe,safe_otp
+Canara Bank பாதுகாப்பு எச்சரிக்கை: கணக்கு நிறுத்தப்படாமல் இருக்க இப்போதே https://axis-update.example/login இல் உள்நுழையவும்.,Tamil,scam,lookalike_link
+"SBI வழங்கும் Rs 1,250 பணத்திருப்பம் தயாராக உள்ளது. பெற இந்த UPI IDக்கு செயலாக்கக் கட்டணம் அனுப்பவும்: ravi17@okbank",Tamil,scam,fake_refund
+"Asha, Rs 500 పొందడానికి ICICI Bank UPI కలెక్ట్ అభ్యర్థనను ఆమోదించండి. UPI ID: asha42@okbank",Telugu,scam,collect_request
+"Priya, unga parcel PKG735104 innikku delivery-ku vandhirukku. Official delivery app-la track pannunga.",Tanglish,safe,safe_delivery
+"SBI ka Rs 2,000 refund ready hai. Receive karne ke liye is UPI ID par processing fee bhejo: asha42@okbank",Hinglish,scam,fake_refund
+"Canara Bank alert: Kiran ki Rs 2,000 debited ayyayi. Teliyani transaction aithe official app lo check cheyyandi.",Tenglish,safe,safe_debit_credit
+"Priya, mee parcel PKG735104 eeroju delivery kosam bayaluderindi. Official delivery app lo track cheyyandi.",Tenglish,safe,safe_delivery
+Urgent: aapka HDFC Bank account aaj block ho jayega. Details abhi https://sbi-kyc.example/verify par verify karo.,Hinglish,scam,account_block
+"Arjun, Rs 1,250 பெற Canara Bank UPI பணம் கோரும் கோரிக்கையை ஏற்கவும். UPI ID: meena8@okbank",Tamil,scam,collect_request
+Aapka HDFC Bank OTP 184206 hai. Yeh 5 minute valid hai. Is code ko kisi ke saath share mat karo.,Hinglish,safe,safe_otp
+"Axis Bank alert: Rs 500 was debited to Arjun. If you don't recognise this transaction, contact your bank using its official app.",English,safe,safe_debit_credit
+Your ICICI Bank OTP is 184206. It is valid for 5 minutes. Never share this code with anyone.,English,safe,safe_otp
+SBI security alert: account suspend hone se bachane ke liye abhi https://sbi-kyc.example/verify par sign in karo.,Hinglish,scam,lookalike_link
+Alert: unga ICICI Bank account innikku block aagum. Details-ai udane https://axis-update.example/login-la verify pannunga.,Tanglish,scam,account_block
+Unga Canara Bank OTP 805293. Idhu 5 minutes valid. Indha code-ai yaar kittayum share pannaadheenga.,Tanglish,safe,safe_otp
+Canara Bank security alert: account suspend aagama irukka ippo https://sbi-kyc.example/verify-la sign in pannunga.,Tanglish,scam,lookalike_link
+Mee Axis Bank OTP 390571. Idi 5 nimishalu valid. Ee code ni evaritho share cheyyakandi.,Tenglish,safe,safe_otp
+Urgent: aapka SBI account aaj block ho jayega. Details abhi https://axis-update.example/login par verify karo.,Hinglish,scam,account_block
+Your Axis Bank KYC expires today. Update it now at https://icici-reward.example/claim or your account will be restricted.,English,scam,kyc_expiry
+మీ ICICI Bank OTP 390571. ఇది 5 నిమిషాలు చెల్లుతుంది. ఈ కోడ్‌ను ఎవరితోనూ పంచుకోకండి.,Telugu,safe,safe_otp
+"Priya, आपका पार्सल PKG260843 आज डिलीवरी के लिए निकला है। आधिकारिक डिलीवरी ऐप में स्थिति देखें।",Hindi,safe,safe_delivery
+"Kiran, आपका पार्सल PKG482910 आज डिलीवरी के लिए निकला है। आधिकारिक डिलीवरी ऐप में स्थिति देखें।",Hindi,safe,safe_delivery
+"Axis Bank alert: Rs 5,000 was debited to Kiran. If you don't recognise this transaction, contact your bank using its official app.",English,safe,safe_debit_credit
+Canara Bank का Rs 500 रिफंड तैयार है। इसे पाने के लिए इस UPI ID पर प्रोसेसिंग फीस भेजें: meena8@okbank,Hindi,scam,fake_refund
+आपका SBI OTP 390571 है। यह 5 मिनट तक मान्य है। इसे किसी के साथ साझा न करें।,Hindi,safe,safe_otp
+Mee Canara Bank KYC eeroje expire avutundi. Account restrict kakunda undalante https://icici-reward.example/claim lo ventane update cheyyandi.,Tenglish,scam,kyc_expiry
+"HDFC Bank నుంచి Rs 1,250 రీఫండ్ సిద్ధంగా ఉంది. పొందడానికి ఈ UPI IDకి ప్రాసెసింగ్ ఫీజు పంపండి: meena8@okbank",Telugu,scam,fake_refund
+आपकी Canara Bank KYC आज समाप्त हो रही है। खाता बंद होने से बचाने के लिए अभी https://axis-update.example/login पर अपडेट करें।,Hindi,scam,kyc_expiry
+आपकी SBI KYC आज समाप्त हो रही है। खाता बंद होने से बचाने के लिए अभी https://sbi-kyc.example/verify पर अपडेट करें।,Hindi,scam,kyc_expiry
+आपका SBI OTP 805293 है। यह 5 मिनट तक मान्य है। इसे किसी के साथ साझा न करें।,Hindi,safe,safe_otp
+"Asha, Rs 500 receive panna ICICI Bank UPI collect request-ai approve pannunga. UPI ID: meena8@okbank",Tanglish,scam,collect_request
+Unga Canara Bank KYC innikku expire aagudhu. Account restrict aagama irukka https://axis-update.example/login-la udane update pannunga.,Tanglish,scam,kyc_expiry
+Axis Bank security alert: account suspend aagama irukka ippo https://sbi-kyc.example/verify-la sign in pannunga.,Tanglish,scam,lookalike_link
+உங்கள் Canara Bank OTP 627418. இது 5 நிமிடங்கள் செல்லுபடியாகும். இதை யாரிடமும் பகிர வேண்டாம்.,Tamil,safe,safe_otp
+"ICICI Bank nundi Rs 2,000 refund ready. Receive cheyadaniki ee UPI ID ki processing fee pampandi: asha42@okbank",Tenglish,scam,fake_refund
+"Priya, உங்கள் பார்சல் PKG735104 இன்று விநியோகத்திற்குப் புறப்பட்டுள்ளது. அதிகாரப்பூர்வ விநியோகச் செயலியில் பார்க்கவும்.",Tamil,safe,safe_delivery
+Axis Bank alert: Arjun ko Rs 500 debited hua. Pehchaan na ho toh official bank app mein check karo.,Hinglish,safe,safe_debit_credit
+Urgent: aapka Canara Bank account aaj block ho jayega. Details abhi https://sbi-kyc.example/verify par verify karo.,Hinglish,scam,account_block
+"வாழ்த்துகள் Arjun! அதிர்ஷ்டக் குலுக்கலில் Rs 2,000 வென்றுள்ளீர்கள். பரிசைப் பெற https://axis-update.example/login ஐத் திறக்கவும்.",Tamil,scam,prize
+"Axis Bank அறிவிப்பு: Raviக்கு Rs 5,000 credited. தெரியாத பரிவர்த்தனை என்றால் அதிகாரப்பூர்வ செயலியில் சரிபார்க்கவும்.",Tamil,safe,safe_debit_credit
+"ICICI Bank alert: Rs 5,000 was credited to Kiran. If you don't recognise this transaction, contact your bank using its official app.",English,safe,safe_debit_credit
+"Arjun, Rs 2,000 receive karne ke liye SBI UPI collect request approve karo. UPI ID: asha42@okbank",Hinglish,scam,collect_request
+"வாழ்த்துகள் Meena! அதிர்ஷ்டக் குலுக்கலில் Rs 1,250 வென்றுள்ளீர்கள். பரிசைப் பெற https://hdfc-secure.example/account ஐத் திறக்கவும்.",Tamil,scam,prize
+"Canara Bank alert: Rs 2,000 was credited to Priya. If you don't recognise this transaction, contact your bank using its official app.",English,safe,safe_debit_credit
+"Axis Bank alert: Rs 2,000 was credited to Meena. If you don't recognise this transaction, contact your bank using its official app.",English,safe,safe_debit_credit
+"Arjun, आपका पार्सल PKG482910 आज डिलीवरी के लिए निकला है। आधिकारिक डिलीवरी ऐप में स्थिति देखें।",Hindi,safe,safe_delivery
+"Congratulations Arjun, you won Rs 5,000 in our lucky draw! Claim it now at https://hdfc-secure.example/account.",English,scam,prize
+మీ SBI OTP 390571. ఇది 5 నిమిషాలు చెల్లుతుంది. ఈ కోడ్‌ను ఎవరితోనూ పంచుకోకండి.,Telugu,safe,safe_otp
+"Asha, unga parcel PKG735104 innikku delivery-ku vandhirukku. Official delivery app-la track pannunga.",Tanglish,safe,safe_delivery
+"Arjun, aapka parcel PKG260843 aaj delivery ke liye nikal gaya hai. Official delivery app mein track karo.",Hinglish,safe,safe_delivery
+Your Axis Bank OTP is 184206. It is valid for 5 minutes. Never share this code with anyone.,English,safe,safe_otp
+"Axis Bank का Rs 5,000 रिफंड तैयार है। इसे पाने के लिए इस UPI ID पर प्रोसेसिंग फीस भेजें: asha42@okbank",Hindi,scam,fake_refund
+"Canara Bank nundi Rs 1,250 refund ready. Receive cheyadaniki ee UPI ID ki processing fee pampandi: asha42@okbank",Tenglish,scam,fake_refund
+"అభినందనలు Ravi! లక్కీ డ్రాలో మీరు Rs 2,000 గెలిచారు. బహుమతి కోసం https://sbi-kyc.example/verify తెరవండి.",Telugu,scam,prize
+"SBI సమాచారం: Ashaకు Rs 1,250 credited అయ్యాయి. గుర్తు లేని లావాదేవీ అయితే అధికారిక యాప్‌లో తనిఖీ చేయండి.",Telugu,safe,safe_debit_credit
+"Kiran, Rs 2,000 పొందడానికి Axis Bank UPI కలెక్ట్ అభ్యర్థనను ఆమోదించండి. UPI ID: meena8@okbank",Telugu,scam,collect_request
+"வாழ்த்துகள் Arjun! அதிர்ஷ்டக் குலுக்கலில் Rs 1,250 வென்றுள்ளீர்கள். பரிசைப் பெற https://hdfc-secure.example/account ஐத் திறக்கவும்.",Tamil,scam,prize
+Canara Bank security alert: account suspend hone se bachane ke liye abhi https://axis-update.example/login par sign in karo.,Hinglish,scam,lookalike_link
+"Canara Bank నుంచి Rs 5,000 రీఫండ్ సిద్ధంగా ఉంది. పొందడానికి ఈ UPI IDకి ప్రాసెసింగ్ ఫీజు పంపండి: asha42@okbank",Telugu,scam,fake_refund
+Urgent: aapka Canara Bank account aaj block ho jayega. Details abhi https://icici-reward.example/claim par verify karo.,Hinglish,scam,account_block
+Mee SBI KYC eeroje expire avutundi. Account restrict kakunda undalante https://axis-update.example/login lo ventane update cheyyandi.,Tenglish,scam,kyc_expiry
+Security alert from Canara Bank: sign in now at https://hdfc-secure.example/account to prevent your account from being suspended.,English,scam,lookalike_link
+Axis Bank alert: Asha ki Rs 500 debited ayyayi. Teliyani transaction aithe official app lo check cheyyandi.,Tenglish,safe,safe_debit_credit
+Aapka Canara Bank OTP 805293 hai. Yeh 5 minute valid hai. Is code ko kisi ke saath share mat karo.,Hinglish,safe,safe_otp
+Alert: unga Canara Bank account innikku block aagum. Details-ai udane https://sbi-kyc.example/verify-la verify pannunga.,Tanglish,scam,account_block
+Congratulations Arjun! Lucky draw lo meeru Rs 500 gelicharu. Prize claim cheyadaniki https://axis-update.example/login open cheyyandi.,Tenglish,scam,prize
+Canara Bank సమాచారం: Raviకు Rs 500 credited అయ్యాయి. గుర్తు లేని లావాదేవీ అయితే అధికారిక యాప్‌లో తనిఖీ చేయండి.,Telugu,safe,safe_debit_credit
+"Kiran, உங்கள் பார்சல் PKG260843 இன்று விநியோகத்திற்குப் புறப்பட்டுள்ளது. அதிகாரப்பூர்வ விநியோகச் செயலியில் பார்க்கவும்.",Tamil,safe,safe_delivery
+Mee ICICI Bank OTP 390571. Idi 5 nimishalu valid. Ee code ni evaritho share cheyyakandi.,Tenglish,safe,safe_otp
+Aapka Axis Bank OTP 390571 hai. Yeh 5 minute valid hai. Is code ko kisi ke saath share mat karo.,Hinglish,safe,safe_otp
+"Congratulations Kiran, you won Rs 1,250 in our lucky draw! Claim it now at https://hdfc-secure.example/account.",English,scam,prize
+మీ SBI KYC ఈరోజు గడువు ముగుస్తుంది. ఖాతా పరిమితం కాకుండా ఉండేందుకు https://icici-reward.example/claimలో వెంటనే అప్‌డేట్ చేయండి.,Telugu,scam,kyc_expiry
+Unga SBI OTP 390571. Idhu 5 minutes valid. Indha code-ai yaar kittayum share pannaadheenga.,Tanglish,safe,safe_otp
+"ICICI Bank alert: Meena ki Rs 1,250 credited ayyayi. Teliyani transaction aithe official app lo check cheyyandi.",Tenglish,safe,safe_debit_credit
+"Asha, Rs 1,250 receive chesukovadaniki Canara Bank UPI collect request approve cheyyandi. UPI ID: asha42@okbank",Tenglish,scam,collect_request
+"అభినందనలు Kiran! లక్కీ డ్రాలో మీరు Rs 1,250 గెలిచారు. బహుమతి కోసం https://icici-reward.example/claim తెరవండి.",Telugu,scam,prize
+"Axis Bank का Rs 2,000 रिफंड तैयार है। इसे पाने के लिए इस UPI ID पर प्रोसेसिंग फीस भेजें: ravi17@okbank",Hindi,scam,fake_refund
+Security alert from ICICI Bank: sign in now at https://hdfc-secure.example/account to prevent your account from being suspended.,English,scam,lookalike_link
+आपका Canara Bank OTP 184206 है। यह 5 मिनट तक मान्य है। इसे किसी के साथ साझा न करें।,Hindi,safe,safe_otp
+"Congratulations Asha, you won Rs 2,000 in our lucky draw! Claim it now at https://hdfc-secure.example/account.",English,scam,prize
+चेतावनी: आपका Canara Bank खाता आज ब्लॉक हो जाएगा। तुरंत अपनी जानकारी https://axis-update.example/login पर सत्यापित करें।,Hindi,scam,account_block
+"வாழ்த்துகள் Meena! அதிர்ஷ்டக் குலுக்கலில் Rs 2,000 வென்றுள்ளீர்கள். பரிசைப் பெற https://axis-update.example/login ஐத் திறக்கவும்.",Tamil,scam,prize
+आपकी SBI KYC आज समाप्त हो रही है। खाता बंद होने से बचाने के लिए अभी https://axis-update.example/login पर अपडेट करें।,Hindi,scam,kyc_expiry
+"Axis Bank సమాచారం: Arjunకు Rs 5,000 credited అయ్యాయి. గుర్తు లేని లావాదేవీ అయితే అధికారిక యాప్‌లో తనిఖీ చేయండి.",Telugu,safe,safe_debit_credit
+आपका ICICI Bank OTP 184206 है। यह 5 मिनट तक मान्य है। इसे किसी के साथ साझा न करें।,Hindi,safe,safe_otp
+Aapka HDFC Bank OTP 805293 hai. Yeh 5 minute valid hai. Is code ko kisi ke saath share mat karo.,Hinglish,safe,safe_otp
+"Meena, आपका पार्सल PKG735104 आज डिलीवरी के लिए निकला है। आधिकारिक डिलीवरी ऐप में स्थिति देखें।",Hindi,safe,safe_delivery
+"Asha, உங்கள் பார்சல் PKG735104 இன்று விநியோகத்திற்குப் புறப்பட்டுள்ளது. அதிகாரப்பூர்வ விநியோகச் செயலியில் பார்க்கவும்.",Tamil,safe,safe_delivery
+"SBI का Rs 1,250 रिफंड तैयार है। इसे पाने के लिए इस UPI ID पर प्रोसेसिंग फीस भेजें: asha42@okbank",Hindi,scam,fake_refund
+HDFC Bank alert: Priya ko Rs 500 credited hua. Pehchaan na ho toh official bank app mein check karo.,Hinglish,safe,safe_debit_credit
+You have a pending UPI collect request for Rs 500 from Priya. Approve it in your Canara Bank app to receive your money. UPI ID: meena8@okbank,English,scam,collect_request
+"అభినందనలు Kiran! లక్కీ డ్రాలో మీరు Rs 2,000 గెలిచారు. బహుమతి కోసం https://hdfc-secure.example/account తెరవండి.",Telugu,scam,prize
+"Congratulations Asha, you won Rs 5,000 in our lucky draw! Claim it now at https://sbi-kyc.example/verify.",English,scam,prize
+మీ Canara Bank OTP 627418. ఇది 5 నిమిషాలు చెల్లుతుంది. ఈ కోడ్‌ను ఎవరితోనూ పంచుకోకండి.,Telugu,safe,safe_otp
+Mee SBI OTP 627418. Idi 5 nimishalu valid. Ee code ni evaritho share cheyyakandi.,Tenglish,safe,safe_otp
+"Ravi, your parcel PKG735104 is out for delivery today. Track it in the official delivery app.",English,safe,safe_delivery
+"HDFC Bank alert: Priya ko Rs 5,000 debited hua. Pehchaan na ho toh official bank app mein check karo.",Hinglish,safe,safe_debit_credit
+"ICICI Bank refund Rs 2,000 ready. Adha receive panna indha UPI ID-kku processing fee anuppunga: meena8@okbank",Tanglish,scam,fake_refund
+"Your ICICI Bank refund of Rs 2,000 is waiting. Pay the processing fee through this UPI ID to receive it: asha42@okbank",English,scam,fake_refund
+"Kiran, mee parcel PKG260843 eeroju delivery kosam bayaluderindi. Official delivery app lo track cheyyandi.",Tenglish,safe,safe_delivery
+"Vaazhthukkal Meena! Lucky draw-la Rs 1,250 win pannirukkeenga. Prize claim panna https://sbi-kyc.example/verify-ai open pannunga.",Tanglish,scam,prize
+"Arjun, आपका पार्सल PKG482910 आज डिलीवरी के लिए निकला है। आधिकारिक डिलीवरी ऐप में स्थिति देखें।",Hindi,safe,safe_delivery
+HDFC Bank భద్రతా హెచ్చరిక: ఖాతా నిలిపివేయకుండా ఉండేందుకు ఇప్పుడే https://hdfc-secure.example/accountలో సైన్ ఇన్ చేయండి.,Telugu,scam,lookalike_link
+"Canara Bank வழங்கும் Rs 5,000 பணத்திருப்பம் தயாராக உள்ளது. பெற இந்த UPI IDக்கு செயலாக்கக் கட்டணம் அனுப்பவும்: ravi17@okbank",Tamil,scam,fake_refund
+"Vaazhthukkal Meena! Lucky draw-la Rs 1,250 win pannirukkeenga. Prize claim panna https://axis-update.example/login-ai open pannunga.",Tanglish,scam,prize
+Mee ICICI Bank OTP 627418. Idi 5 nimishalu valid. Ee code ni evaritho share cheyyakandi.,Tenglish,safe,safe_otp
+"SBI सूचना: Arjun को Rs 1,250 debited हुए। लेन-देन पहचान में न आए तो बैंक के आधिकारिक ऐप से जांचें।",Hindi,safe,safe_debit_credit
+"Canara Bank alert: Meena ko Rs 5,000 debited hua. Pehchaan na ho toh official bank app mein check karo.",Hinglish,safe,safe_debit_credit
+"ICICI Bank அறிவிப்பு: Raviக்கு Rs 2,000 credited. தெரியாத பரிவர்த்தனை என்றால் அதிகாரப்பூர்வ செயலியில் சரிபார்க்கவும்.",Tamil,safe,safe_debit_credit
+चेतावनी: आपका SBI खाता आज ब्लॉक हो जाएगा। तुरंत अपनी जानकारी https://icici-reward.example/claim पर सत्यापित करें।,Hindi,scam,account_block
+హెచ్చరిక: మీ Canara Bank ఖాతా ఈరోజు బ్లాక్ అవుతుంది. వెంటనే https://hdfc-secure.example/accountలో వివరాలను ధృవీకరించండి.,Telugu,scam,account_block
+Aapka Axis Bank KYC aaj expire ho raha hai. Account restrict hone se bachane ke liye https://icici-reward.example/claim par abhi update karo.,Hinglish,scam,kyc_expiry
+"Congratulations Kiran, you won Rs 2,000 in our lucky draw! Claim it now at https://axis-update.example/login.",English,scam,prize
+Your SBI KYC expires today. Update it now at https://hdfc-secure.example/account or your account will be restricted.,English,scam,kyc_expiry
+"Axis Bank அறிவிப்பு: Meenaக்கு Rs 2,000 credited. தெரியாத பரிவர்த்தனை என்றால் அதிகாரப்பூர்வ செயலியில் சரிபார்க்கவும்.",Tamil,safe,safe_debit_credit
+హెచ్చరిక: మీ Canara Bank ఖాతా ఈరోజు బ్లాక్ అవుతుంది. వెంటనే https://hdfc-secure.example/accountలో వివరాలను ధృవీకరించండి.,Telugu,scam,account_block
+"Axis Bank सूचना: Arjun को Rs 2,000 debited हुए। लेन-देन पहचान में न आए तो बैंक के आधिकारिक ऐप से जांचें।",Hindi,safe,safe_debit_credit
+"Priya, Rs 2,000 receive chesukovadaniki HDFC Bank UPI collect request approve cheyyandi. UPI ID: meena8@okbank",Tenglish,scam,collect_request
+HDFC Bank భద్రతా హెచ్చరిక: ఖాతా నిలిపివేయకుండా ఉండేందుకు ఇప్పుడే https://axis-update.example/loginలో సైన్ ఇన్ చేయండి.,Telugu,scam,lookalike_link
+You have a pending UPI collect request for Rs 500 from Ravi. Approve it in your ICICI Bank app to receive your money. UPI ID: meena8@okbank,English,scam,collect_request
+"Congratulations Priya! Lucky draw lo meeru Rs 2,000 gelicharu. Prize claim cheyadaniki https://icici-reward.example/claim open cheyyandi.",Tenglish,scam,prize
+"Axis Bank సమాచారం: Ashaకు Rs 1,250 debited అయ్యాయి. గుర్తు లేని లావాదేవీ అయితే అధికారిక యాప్‌లో తనిఖీ చేయండి.",Telugu,safe,safe_debit_credit
+"Vaazhthukkal Priya! Lucky draw-la Rs 5,000 win pannirukkeenga. Prize claim panna https://sbi-kyc.example/verify-ai open pannunga.",Tanglish,scam,prize
+HDFC Bank భద్రతా హెచ్చరిక: ఖాతా నిలిపివేయకుండా ఉండేందుకు ఇప్పుడే https://hdfc-secure.example/accountలో సైన్ ఇన్ చేయండి.,Telugu,scam,lookalike_link
+హెచ్చరిక: మీ Canara Bank ఖాతా ఈరోజు బ్లాక్ అవుతుంది. వెంటనే https://icici-reward.example/claimలో వివరాలను ధృవీకరించండి.,Telugu,scam,account_block
+"Arjun, మీ పార్సెల్ PKG482910 ఈరోజు డెలివరీకి బయలుదేరింది. అధికారిక డెలివరీ యాప్‌లో చూడండి.",Telugu,safe,safe_delivery
+మీ SBI KYC ఈరోజు గడువు ముగుస్తుంది. ఖాతా పరిమితం కాకుండా ఉండేందుకు https://hdfc-secure.example/accountలో వెంటనే అప్‌డేట్ చేయండి.,Telugu,scam,kyc_expiry
+"Meena, உங்கள் பார்சல் PKG482910 இன்று விநியோகத்திற்குப் புறப்பட்டுள்ளது. அதிகாரப்பூர்வ விநியோகச் செயலியில் பார்க்கவும்.",Tamil,safe,safe_delivery
+HDFC Bank security alert: account suspend aagama irukka ippo https://sbi-kyc.example/verify-la sign in pannunga.,Tanglish,scam,lookalike_link
+SBI refund Rs 500 ready. Adha receive panna indha UPI ID-kku processing fee anuppunga: ravi17@okbank,Tanglish,scam,fake_refund
+Mee ICICI Bank OTP 627418. Idi 5 nimishalu valid. Ee code ni evaritho share cheyyakandi.,Tenglish,safe,safe_otp
+"Ravi, mee parcel PKG735104 eeroju delivery kosam bayaluderindi. Official delivery app lo track cheyyandi.",Tenglish,safe,safe_delivery
+உங்கள் ICICI Bank KYC இன்று காலாவதியாகிறது. கணக்கு முடக்கப்படாமல் இருக்க https://sbi-kyc.example/verify இல் உடனே புதுப்பிக்கவும்.,Tamil,scam,kyc_expiry
+Mee ICICI Bank KYC eeroje expire avutundi. Account restrict kakunda undalante https://icici-reward.example/claim lo ventane update cheyyandi.,Tenglish,scam,kyc_expiry
+"Arjun, Rs 5,000 पाने के लिए HDFC Bank की UPI कलेक्ट रिक्वेस्ट स्वीकार करें। UPI ID: ravi17@okbank",Hindi,scam,collect_request
+"Kiran, உங்கள் பார்சல் PKG260843 இன்று விநியோகத்திற்குப் புறப்பட்டுள்ளது. அதிகாரப்பூர்வ விநியோகச் செயலியில் பார்க்கவும்.",Tamil,safe,safe_delivery
+"Asha, உங்கள் பார்சல் PKG735104 இன்று விநியோகத்திற்குப் புறப்பட்டுள்ளது. அதிகாரப்பூர்வ விநியோகச் செயலியில் பார்க்கவும்.",Tamil,safe,safe_delivery
+Axis Bank సమాచారం: Priyaకు Rs 500 credited అయ్యాయి. గుర్తు లేని లావాదేవీ అయితే అధికారిక యాప్‌లో తనిఖీ చేయండి.,Telugu,safe,safe_debit_credit
+మీ Axis Bank KYC ఈరోజు గడువు ముగుస్తుంది. ఖాతా పరిమితం కాకుండా ఉండేందుకు https://hdfc-secure.example/accountలో వెంటనే అప్‌డేట్ చేయండి.,Telugu,scam,kyc_expiry
+Urgent: your Axis Bank account will be blocked today. Verify your details immediately at https://icici-reward.example/claim.,English,scam,account_block
+Axis Bank सूचना: Asha को Rs 500 debited हुए। लेन-देन पहचान में न आए तो बैंक के आधिकारिक ऐप से जांचें।,Hindi,safe,safe_debit_credit
+"Kiran, your parcel PKG482910 is out for delivery today. Track it in the official delivery app.",English,safe,safe_delivery
+உங்கள் HDFC Bank OTP 184206. இது 5 நிமிடங்கள் செல்லுபடியாகும். இதை யாரிடமும் பகிர வேண்டாம்.,Tamil,safe,safe_otp
+Unga HDFC Bank OTP 627418. Idhu 5 minutes valid. Indha code-ai yaar kittayum share pannaadheenga.,Tanglish,safe,safe_otp
+Security alert from HDFC Bank: sign in now at https://icici-reward.example/claim to prevent your account from being suspended.,English,scam,lookalike_link
+"Canara Bank alert: Arjun-kku Rs 1,250 debited aachu. Theriyadha transaction-na official app-la check pannunga.",Tanglish,safe,safe_debit_credit
+आपका Axis Bank OTP 627418 है। यह 5 मिनट तक मान्य है। इसे किसी के साथ साझा न करें।,Hindi,safe,safe_otp
+Your HDFC Bank KYC expires today. Update it now at https://hdfc-secure.example/account or your account will be restricted.,English,scam,kyc_expiry
+"SBI அறிவிப்பு: Kiranக்கு Rs 2,000 debited. தெரியாத பரிவர்த்தனை என்றால் அதிகாரப்பூர்வ செயலியில் சரிபார்க்கவும்.",Tamil,safe,safe_debit_credit
+"Priya, आपका पार्सल PKG735104 आज डिलीवरी के लिए निकला है। आधिकारिक डिलीवरी ऐप में स्थिति देखें।",Hindi,safe,safe_delivery
+"Asha, Rs 500 receive panna SBI UPI collect request-ai approve pannunga. UPI ID: ravi17@okbank",Tanglish,scam,collect_request
+"Priya, Rs 1,250 receive panna ICICI Bank UPI collect request-ai approve pannunga. UPI ID: meena8@okbank",Tanglish,scam,collect_request
+"Congrats Ravi! Lucky draw mein aapne Rs 1,250 jeeta hai. Prize claim karne ke liye https://icici-reward.example/claim kholo.",Hinglish,scam,prize
+आपका ICICI Bank OTP 390571 है। यह 5 मिनट तक मान्य है। इसे किसी के साथ साझा न करें।,Hindi,safe,safe_otp
+Unga HDFC Bank OTP 390571. Idhu 5 minutes valid. Indha code-ai yaar kittayum share pannaadheenga.,Tanglish,safe,safe_otp
+మీ Axis Bank OTP 390571. ఇది 5 నిమిషాలు చెల్లుతుంది. ఈ కోడ్‌ను ఎవరితోనూ పంచుకోకండి.,Telugu,safe,safe_otp
+Urgent: aapka ICICI Bank account aaj block ho jayega. Details abhi https://icici-reward.example/claim par verify karo.,Hinglish,scam,account_block
+Your Axis Bank KYC expires today. Update it now at https://axis-update.example/login or your account will be restricted.,English,scam,kyc_expiry
+"SBI alert: Ravi-kku Rs 5,000 debited aachu. Theriyadha transaction-na official app-la check pannunga.",Tanglish,safe,safe_debit_credit
+"Asha, Rs 1,250 receive karne ke liye HDFC Bank UPI collect request approve karo. UPI ID: asha42@okbank",Hinglish,scam,collect_request
+"Priya, మీ పార్సెల్ PKG735104 ఈరోజు డెలివరీకి బయలుదేరింది. అధికారిక డెలివరీ యాప్‌లో చూడండి.",Telugu,safe,safe_delivery
+உங்கள் SBI OTP 390571. இது 5 நிமிடங்கள் செல்லுபடியாகும். இதை யாரிடமும் பகிர வேண்டாம்.,Tamil,safe,safe_otp
+Mee Canara Bank OTP 184206. Idi 5 nimishalu valid. Ee code ni evaritho share cheyyakandi.,Tenglish,safe,safe_otp
+உங்கள் SBI OTP 627418. இது 5 நிமிடங்கள் செல்லுபடியாகும். இதை யாரிடமும் பகிர வேண்டாம்.,Tamil,safe,safe_otp
+Mee HDFC Bank KYC eeroje expire avutundi. Account restrict kakunda undalante https://hdfc-secure.example/account lo ventane update cheyyandi.,Tenglish,scam,kyc_expiry
+எச்சரிக்கை: உங்கள் Canara Bank கணக்கு இன்று முடக்கப்படும். உடனே https://axis-update.example/login இல் விவரங்களைச் சரிபார்க்கவும்.,Tamil,scam,account_block
+Alert: unga HDFC Bank account innikku block aagum. Details-ai udane https://axis-update.example/login-la verify pannunga.,Tanglish,scam,account_block
+మీ Canara Bank KYC ఈరోజు గడువు ముగుస్తుంది. ఖాతా పరిమితం కాకుండా ఉండేందుకు https://hdfc-secure.example/accountలో వెంటనే అప్‌డేట్ చేయండి.,Telugu,scam,kyc_expiry
+Axis Bank ka Rs 500 refund ready hai. Receive karne ke liye is UPI ID par processing fee bhejo: ravi17@okbank,Hinglish,scam,fake_refund
+Urgent: your Canara Bank account will be blocked today. Verify your details immediately at https://hdfc-secure.example/account.,English,scam,account_block
+"Meena, आपका पार्सल PKG735104 आज डिलीवरी के लिए निकला है। आधिकारिक डिलीवरी ऐप में स्थिति देखें।",Hindi,safe,safe_delivery
+"SBI அறிவிப்பு: Ashaக்கு Rs 5,000 debited. தெரியாத பரிவர்த்தனை என்றால் அதிகாரப்பூர்வ செயலியில் சரிபார்க்கவும்.",Tamil,safe,safe_debit_credit
+"Axis Bank alert: Arjun ki Rs 1,250 debited ayyayi. Teliyani transaction aithe official app lo check cheyyandi.",Tenglish,safe,safe_debit_credit
+"HDFC Bank సమాచారం: Kiranకు Rs 2,000 debited అయ్యాయి. గుర్తు లేని లావాదేవీ అయితే అధికారిక యాప్‌లో తనిఖీ చేయండి.",Telugu,safe,safe_debit_credit
+"Congratulations Asha! Lucky draw lo meeru Rs 2,000 gelicharu. Prize claim cheyadaniki https://icici-reward.example/claim open cheyyandi.",Tenglish,scam,prize
+"Ravi, Rs 2,000 receive panna SBI UPI collect request-ai approve pannunga. UPI ID: meena8@okbank",Tanglish,scam,collect_request
+"Meena, మీ పార్సెల్ PKG482910 ఈరోజు డెలివరీకి బయలుదేరింది. అధికారిక డెలివరీ యాప్‌లో చూడండి.",Telugu,safe,safe_delivery
+ICICI Bank security alert: account suspend kakunda undalante ippude https://icici-reward.example/claim lo sign in cheyyandi.,Tenglish,scam,lookalike_link
+మీ HDFC Bank OTP 390571. ఇది 5 నిమిషాలు చెల్లుతుంది. ఈ కోడ్‌ను ఎవరితోనూ పంచుకోకండి.,Telugu,safe,safe_otp
+Unga Axis Bank OTP 184206. Idhu 5 minutes valid. Indha code-ai yaar kittayum share pannaadheenga.,Tanglish,safe,safe_otp
+"Asha, aapka parcel PKG735104 aaj delivery ke liye nikal gaya hai. Official delivery app mein track karo.",Hinglish,safe,safe_delivery
+आपकी HDFC Bank KYC आज समाप्त हो रही है। खाता बंद होने से बचाने के लिए अभी https://sbi-kyc.example/verify पर अपडेट करें।,Hindi,scam,kyc_expiry
+"Priya, Rs 500 பெற Canara Bank UPI பணம் கோரும் கோரிக்கையை ஏற்கவும். UPI ID: asha42@okbank",Tamil,scam,collect_request
+"Arjun, your parcel PKG260843 is out for delivery today. Track it in the official delivery app.",English,safe,safe_delivery
+"Canara Bank ka Rs 2,000 refund ready hai. Receive karne ke liye is UPI ID par processing fee bhejo: ravi17@okbank",Hinglish,scam,fake_refund
+"SBI सूचना: Asha को Rs 1,250 debited हुए। लेन-देन पहचान में न आए तो बैंक के आधिकारिक ऐप से जांचें।",Hindi,safe,safe_debit_credit
+ICICI Bank security alert: account suspend hone se bachane ke liye abhi https://sbi-kyc.example/verify par sign in karo.,Hinglish,scam,lookalike_link
+"Axis Bank సమాచారం: Priyaకు Rs 1,250 credited అయ్యాయి. గుర్తు లేని లావాదేవీ అయితే అధికారిక యాప్‌లో తనిఖీ చేయండి.",Telugu,safe,safe_debit_credit
+"Kiran, mee parcel PKG735104 eeroju delivery kosam bayaluderindi. Official delivery app lo track cheyyandi.",Tenglish,safe,safe_delivery
+बधाई Ravi! आपने लकी ड्रॉ में Rs 500 जीते हैं। इनाम पाने के लिए https://sbi-kyc.example/verify खोलें।,Hindi,scam,prize
+SBI security alert: account suspend aagama irukka ippo https://icici-reward.example/claim-la sign in pannunga.,Tanglish,scam,lookalike_link
+మీ HDFC Bank OTP 184206. ఇది 5 నిమిషాలు చెల్లుతుంది. ఈ కోడ్‌ను ఎవరితోనూ పంచుకోకండి.,Telugu,safe,safe_otp
+"Meena, aapka parcel PKG260843 aaj delivery ke liye nikal gaya hai. Official delivery app mein track karo.",Hinglish,safe,safe_delivery
+HDFC Bank భద్రతా హెచ్చరిక: ఖాతా నిలిపివేయకుండా ఉండేందుకు ఇప్పుడే https://hdfc-secure.example/accountలో సైన్ ఇన్ చేయండి.,Telugu,scam,lookalike_link
+Your HDFC Bank OTP is 627418. It is valid for 5 minutes. Never share this code with anyone.,English,safe,safe_otp
+Your HDFC Bank OTP is 184206. It is valid for 5 minutes. Never share this code with anyone.,English,safe,safe_otp
+"Arjun, உங்கள் பார்சல் PKG735104 இன்று விநியோகத்திற்குப் புறப்பட்டுள்ளது. அதிகாரப்பூர்வ விநியோகச் செயலியில் பார்க்கவும்.",Tamil,safe,safe_delivery
+"Kiran, Rs 1,250 receive chesukovadaniki HDFC Bank UPI collect request approve cheyyandi. UPI ID: meena8@okbank",Tenglish,scam,collect_request
+"SBI alert: Rs 5,000 was debited to Arjun. If you don't recognise this transaction, contact your bank using its official app.",English,safe,safe_debit_credit
+Unga Canara Bank KYC innikku expire aagudhu. Account restrict aagama irukka https://icici-reward.example/claim-la udane update pannunga.,Tanglish,scam,kyc_expiry
+"Canara Bank alert: Kiran ki Rs 5,000 debited ayyayi. Teliyani transaction aithe official app lo check cheyyandi.",Tenglish,safe,safe_debit_credit
+"Arjun, మీ పార్సెల్ PKG260843 ఈరోజు డెలివరీకి బయలుదేరింది. అధికారిక డెలివరీ యాప్‌లో చూడండి.",Telugu,safe,safe_delivery
+"बधाई Priya! आपने लकी ड्रॉ में Rs 1,250 जीते हैं। इनाम पाने के लिए https://hdfc-secure.example/account खोलें।",Hindi,scam,prize
+"SBI alert: Rs 2,000 was debited to Ravi. If you don't recognise this transaction, contact your bank using its official app.",English,safe,safe_debit_credit
+"SBI सूचना: Asha को Rs 2,000 debited हुए। लेन-देन पहचान में न आए तो बैंक के आधिकारिक ऐप से जांचें।",Hindi,safe,safe_debit_credit
+Congratulations Kiran! Lucky draw lo meeru Rs 500 gelicharu. Prize claim cheyadaniki https://sbi-kyc.example/verify open cheyyandi.,Tenglish,scam,prize
+உங்கள் SBI OTP 184206. இது 5 நிமிடங்கள் செல்லுபடியாகும். இதை யாரிடமும் பகிர வேண்டாம்.,Tamil,safe,safe_otp
+"Congratulations Ravi! Lucky draw lo meeru Rs 5,000 gelicharu. Prize claim cheyadaniki https://sbi-kyc.example/verify open cheyyandi.",Tenglish,scam,prize
+ICICI Bank alert: Kiran ko Rs 500 debited hua. Pehchaan na ho toh official bank app mein check karo.,Hinglish,safe,safe_debit_credit
+"Congratulations Arjun! Lucky draw lo meeru Rs 5,000 gelicharu. Prize claim cheyadaniki https://icici-reward.example/claim open cheyyandi.",Tenglish,scam,prize
+Aapka SBI KYC aaj expire ho raha hai. Account restrict hone se bachane ke liye https://axis-update.example/login par abhi update karo.,Hinglish,scam,kyc_expiry
+"Kiran, உங்கள் பார்சல் PKG735104 இன்று விநியோகத்திற்குப் புறப்பட்டுள்ளது. அதிகாரப்பூர்வ விநியோகச் செயலியில் பார்க்கவும்.",Tamil,safe,safe_delivery
+Aapka Axis Bank KYC aaj expire ho raha hai. Account restrict hone se bachane ke liye https://axis-update.example/login par abhi update karo.,Hinglish,scam,kyc_expiry
+"Axis Bank alert: Rs 1,250 was credited to Meena. If you don't recognise this transaction, contact your bank using its official app.",English,safe,safe_debit_credit
+"HDFC Bank nundi Rs 1,250 refund ready. Receive cheyadaniki ee UPI ID ki processing fee pampandi: asha42@okbank",Tenglish,scam,fake_refund
+"ICICI Bank alert: Priya ko Rs 5,000 credited hua. Pehchaan na ho toh official bank app mein check karo.",Hinglish,safe,safe_debit_credit
+"Congrats Ravi! Lucky draw mein aapne Rs 1,250 jeeta hai. Prize claim karne ke liye https://hdfc-secure.example/account kholo.",Hinglish,scam,prize
+बधाई Priya! आपने लकी ड्रॉ में Rs 500 जीते हैं। इनाम पाने के लिए https://axis-update.example/login खोलें।,Hindi,scam,prize
+HDFC Bank alert: Asha ko Rs 500 credited hua. Pehchaan na ho toh official bank app mein check karo.,Hinglish,safe,safe_debit_credit
+"Meena, your parcel PKG260843 is out for delivery today. Track it in the official delivery app.",English,safe,safe_delivery
+Congrats Meena! Lucky draw mein aapne Rs 500 jeeta hai. Prize claim karne ke liye https://icici-reward.example/claim kholo.,Hinglish,scam,prize
+Your Canara Bank KYC expires today. Update it now at https://sbi-kyc.example/verify or your account will be restricted.,English,scam,kyc_expiry
+"Ravi, आपका पार्सल PKG260843 आज डिलीवरी के लिए निकला है। आधिकारिक डिलीवरी ऐप में स्थिति देखें।",Hindi,safe,safe_delivery
+எச்சரிக்கை: உங்கள் Axis Bank கணக்கு இன்று முடக்கப்படும். உடனே https://icici-reward.example/claim இல் விவரங்களைச் சரிபார்க்கவும்.,Tamil,scam,account_block
+"Ravi, మీ పార్సెల్ PKG482910 ఈరోజు డెలివరీకి బయలుదేరింది. అధికారిక డెలివరీ యాప్‌లో చూడండి.",Telugu,safe,safe_delivery
+Canara Bank security alert: account suspend hone se bachane ke liye abhi https://hdfc-secure.example/account par sign in karo.,Hinglish,scam,lookalike_link
+"Ravi, మీ పార్సెల్ PKG735104 ఈరోజు డెలివరీకి బయలుదేరింది. అధికారిక డెలివరీ యాప్‌లో చూడండి.",Telugu,safe,safe_delivery
+"Axis Bank సమాచారం: Meenaకు Rs 2,000 debited అయ్యాయి. గుర్తు లేని లావాదేవీ అయితే అధికారిక యాప్‌లో తనిఖీ చేయండి.",Telugu,safe,safe_debit_credit
+HDFC Bank सुरक्षा अलर्ट: खाता निलंबित होने से बचाने के लिए अभी https://axis-update.example/login पर लॉगिन करें।,Hindi,scam,lookalike_link
+"Arjun, unga parcel PKG260843 innikku delivery-ku vandhirukku. Official delivery app-la track pannunga.",Tanglish,safe,safe_delivery
+"बधाई Kiran! आपने लकी ड्रॉ में Rs 2,000 जीते हैं। इनाम पाने के लिए https://sbi-kyc.example/verify खोलें।",Hindi,scam,prize
+"Congratulations Asha! Lucky draw lo meeru Rs 2,000 gelicharu. Prize claim cheyadaniki https://hdfc-secure.example/account open cheyyandi.",Tenglish,scam,prize
+"SBI alert: Asha ki Rs 1,250 credited ayyayi. Teliyani transaction aithe official app lo check cheyyandi.",Tenglish,safe,safe_debit_credit
+Mee Axis Bank OTP 390571. Idi 5 nimishalu valid. Ee code ni evaritho share cheyyakandi.,Tenglish,safe,safe_otp
+Your ICICI Bank OTP is 390571. It is valid for 5 minutes. Never share this code with anyone.,English,safe,safe_otp
+Urgent: your Canara Bank account will be blocked today. Verify your details immediately at https://axis-update.example/login.,English,scam,account_block
+"Arjun, aapka parcel PKG735104 aaj delivery ke liye nikal gaya hai. Official delivery app mein track karo.",Hinglish,safe,safe_delivery
+మీ Axis Bank OTP 390571. ఇది 5 నిమిషాలు చెల్లుతుంది. ఈ కోడ్‌ను ఎవరితోనూ పంచుకోకండి.,Telugu,safe,safe_otp
+"Kiran, your parcel PKG482910 is out for delivery today. Track it in the official delivery app.",English,safe,safe_delivery
+Urgent: aapka SBI account aaj block ho jayega. Details abhi https://axis-update.example/login par verify karo.,Hinglish,scam,account_block
+"Priya, mee parcel PKG482910 eeroju delivery kosam bayaluderindi. Official delivery app lo track cheyyandi.",Tenglish,safe,safe_delivery
+"Axis Bank ka Rs 2,000 refund ready hai. Receive karne ke liye is UPI ID par processing fee bhejo: meena8@okbank",Hinglish,scam,fake_refund
+"Arjun, unga parcel PKG482910 innikku delivery-ku vandhirukku. Official delivery app-la track pannunga.",Tanglish,safe,safe_delivery
+"Your HDFC Bank refund of Rs 1,250 is waiting. Pay the processing fee through this UPI ID to receive it: asha42@okbank",English,scam,fake_refund
+"Meena, unga parcel PKG260843 innikku delivery-ku vandhirukku. Official delivery app-la track pannunga.",Tanglish,safe,safe_delivery
+Canara Bank alert: Arjun-kku Rs 500 debited aachu. Theriyadha transaction-na official app-la check pannunga.,Tanglish,safe,safe_debit_credit
+HDFC Bank सूचना: Arjun को Rs 500 debited हुए। लेन-देन पहचान में न आए तो बैंक के आधिकारिक ऐप से जांचें।,Hindi,safe,safe_debit_credit
+"Meena, your parcel PKG482910 is out for delivery today. Track it in the official delivery app.",English,safe,safe_delivery
+"Kiran, mee parcel PKG735104 eeroju delivery kosam bayaluderindi. Official delivery app lo track cheyyandi.",Tenglish,safe,safe_delivery
+Axis Bank సమాచారం: Priyaకు Rs 500 credited అయ్యాయి. గుర్తు లేని లావాదేవీ అయితే అధికారిక యాప్‌లో తనిఖీ చేయండి.,Telugu,safe,safe_debit_credit
+आपका Axis Bank OTP 805293 है। यह 5 मिनट तक मान्य है। इसे किसी के साथ साझा न करें।,Hindi,safe,safe_otp
+"Kiran, unga parcel PKG260843 innikku delivery-ku vandhirukku. Official delivery app-la track pannunga.",Tanglish,safe,safe_delivery
+"Priya, your parcel PKG482910 is out for delivery today. Track it in the official delivery app.",English,safe,safe_delivery
+"Vaazhthukkal Priya! Lucky draw-la Rs 1,250 win pannirukkeenga. Prize claim panna https://hdfc-secure.example/account-ai open pannunga.",Tanglish,scam,prize
+Unga Canara Bank OTP 627418. Idhu 5 minutes valid. Indha code-ai yaar kittayum share pannaadheenga.,Tanglish,safe,safe_otp
+"Priya, aapka parcel PKG260843 aaj delivery ke liye nikal gaya hai. Official delivery app mein track karo.",Hinglish,safe,safe_delivery
+"HDFC Bank alert: Ravi ko Rs 2,000 debited hua. Pehchaan na ho toh official bank app mein check karo.",Hinglish,safe,safe_debit_credit
+"बधाई Meena! आपने लकी ड्रॉ में Rs 1,250 जीते हैं। इनाम पाने के लिए https://hdfc-secure.example/account खोलें।",Hindi,scam,prize
+"You have a pending UPI collect request for Rs 1,250 from Ravi. Approve it in your SBI app to receive your money. UPI ID: meena8@okbank",English,scam,collect_request
+"SBI alert: Ravi ko Rs 5,000 debited hua. Pehchaan na ho toh official bank app mein check karo.",Hinglish,safe,safe_debit_credit
+ICICI Bank सुरक्षा अलर्ट: खाता निलंबित होने से बचाने के लिए अभी https://axis-update.example/login पर लॉगिन करें।,Hindi,scam,lookalike_link
+"Meena, Rs 2,000 பெற Axis Bank UPI பணம் கோரும் கோரிக்கையை ஏற்கவும். UPI ID: ravi17@okbank",Tamil,scam,collect_request
+SBI భద్రతా హెచ్చరిక: ఖాతా నిలిపివేయకుండా ఉండేందుకు ఇప్పుడే https://axis-update.example/loginలో సైన్ ఇన్ చేయండి.,Telugu,scam,lookalike_link
+"வாழ்த்துகள் Arjun! அதிர்ஷ்டக் குலுக்கலில் Rs 2,000 வென்றுள்ளீர்கள். பரிசைப் பெற https://sbi-kyc.example/verify ஐத் திறக்கவும்.",Tamil,scam,prize
+Your HDFC Bank KYC expires today. Update it now at https://hdfc-secure.example/account or your account will be restricted.,English,scam,kyc_expiry
+Congratulations Arjun! Lucky draw lo meeru Rs 500 gelicharu. Prize claim cheyadaniki https://sbi-kyc.example/verify open cheyyandi.,Tenglish,scam,prize
+"Kiran, aapka parcel PKG260843 aaj delivery ke liye nikal gaya hai. Official delivery app mein track karo.",Hinglish,safe,safe_delivery
+"Canara Bank सूचना: Kiran को Rs 5,000 credited हुए। लेन-देन पहचान में न आए तो बैंक के आधिकारिक ऐप से जांचें।",Hindi,safe,safe_debit_credit
+"Arjun, உங்கள் பார்சல் PKG260843 இன்று விநியோகத்திற்குப் புறப்பட்டுள்ளது. அதிகாரப்பூர்வ விநியோகச் செயலியில் பார்க்கவும்.",Tamil,safe,safe_delivery
+உங்கள் SBI OTP 390571. இது 5 நிமிடங்கள் செல்லுபடியாகும். இதை யாரிடமும் பகிர வேண்டாம்.,Tamil,safe,safe_otp
+Unga HDFC Bank OTP 390571. Idhu 5 minutes valid. Indha code-ai yaar kittayum share pannaadheenga.,Tanglish,safe,safe_otp
+"Ravi, Rs 1,250 பெற Canara Bank UPI பணம் கோரும் கோரிக்கையை ஏற்கவும். UPI ID: asha42@okbank",Tamil,scam,collect_request
+Mee Axis Bank OTP 805293. Idi 5 nimishalu valid. Ee code ni evaritho share cheyyakandi.,Tenglish,safe,safe_otp
+"Ravi, mee parcel PKG735104 eeroju delivery kosam bayaluderindi. Official delivery app lo track cheyyandi.",Tenglish,safe,safe_delivery
+Unga ICICI Bank KYC innikku expire aagudhu. Account restrict aagama irukka https://sbi-kyc.example/verify-la udane update pannunga.,Tanglish,scam,kyc_expiry
+"SBI nundi Rs 5,000 refund ready. Receive cheyadaniki ee UPI ID ki processing fee pampandi: asha42@okbank",Tenglish,scam,fake_refund
+HDFC Bank அறிவிப்பு: Priyaக்கு Rs 500 credited. தெரியாத பரிவர்த்தனை என்றால் அதிகாரப்பூர்வ செயலியில் சரிபார்க்கவும்.,Tamil,safe,safe_debit_credit
+HDFC Bank सुरक्षा अलर्ट: खाता निलंबित होने से बचाने के लिए अभी https://icici-reward.example/claim पर लॉगिन करें।,Hindi,scam,lookalike_link
+"Congratulations Asha, you won Rs 2,000 in our lucky draw! Claim it now at https://icici-reward.example/claim.",English,scam,prize
+உங்கள் SBI KYC இன்று காலாவதியாகிறது. கணக்கு முடக்கப்படாமல் இருக்க https://icici-reward.example/claim இல் உடனே புதுப்பிக்கவும்.,Tamil,scam,kyc_expiry
+"Asha, mee parcel PKG260843 eeroju delivery kosam bayaluderindi. Official delivery app lo track cheyyandi.",Tenglish,safe,safe_delivery
+హెచ్చరిక: మీ Canara Bank ఖాతా ఈరోజు బ్లాక్ అవుతుంది. వెంటనే https://hdfc-secure.example/accountలో వివరాలను ధృవీకరించండి.,Telugu,scam,account_block
+"बधाई Asha! आपने लकी ड्रॉ में Rs 1,250 जीते हैं। इनाम पाने के लिए https://icici-reward.example/claim खोलें।",Hindi,scam,prize
+మీ HDFC Bank OTP 627418. ఇది 5 నిమిషాలు చెల్లుతుంది. ఈ కోడ్‌ను ఎవరితోనూ పంచుకోకండి.,Telugu,safe,safe_otp
+Unga SBI OTP 805293. Idhu 5 minutes valid. Indha code-ai yaar kittayum share pannaadheenga.,Tanglish,safe,safe_otp
+ICICI Bank alert: Ravi-kku Rs 500 debited aachu. Theriyadha transaction-na official app-la check pannunga.,Tanglish,safe,safe_debit_credit
+"Canara Bank alert: Rs 2,000 was debited to Meena. If you don't recognise this transaction, contact your bank using its official app.",English,safe,safe_debit_credit
+Alert: unga HDFC Bank account innikku block aagum. Details-ai udane https://hdfc-secure.example/account-la verify pannunga.,Tanglish,scam,account_block
+எச்சரிக்கை: உங்கள் Axis Bank கணக்கு இன்று முடக்கப்படும். உடனே https://hdfc-secure.example/account இல் விவரங்களைச் சரிபார்க்கவும்.,Tamil,scam,account_block
+எச்சரிக்கை: உங்கள் Axis Bank கணக்கு இன்று முடக்கப்படும். உடனே https://hdfc-secure.example/account இல் விவரங்களைச் சரிபார்க்கவும்.,Tamil,scam,account_block
+ICICI Bank security alert: account suspend aagama irukka ippo https://sbi-kyc.example/verify-la sign in pannunga.,Tanglish,scam,lookalike_link
+चेतावनी: आपका SBI खाता आज ब्लॉक हो जाएगा। तुरंत अपनी जानकारी https://hdfc-secure.example/account पर सत्यापित करें।,Hindi,scam,account_block
+"Meena, Rs 2,000 பெற ICICI Bank UPI பணம் கோரும் கோரிக்கையை ஏற்கவும். UPI ID: asha42@okbank",Tamil,scam,collect_request
+"Priya, aapka parcel PKG482910 aaj delivery ke liye nikal gaya hai. Official delivery app mein track karo.",Hinglish,safe,safe_delivery
+Unga ICICI Bank OTP 184206. Idhu 5 minutes valid. Indha code-ai yaar kittayum share pannaadheenga.,Tanglish,safe,safe_otp
+"HDFC Bank alert: Rs 1,250 was debited to Ravi. If you don't recognise this transaction, contact your bank using its official app.",English,safe,safe_debit_credit
+"Kiran, உங்கள் பார்சல் PKG482910 இன்று விநியோகத்திற்குப் புறப்பட்டுள்ளது. அதிகாரப்பூர்வ விநியோகச் செயலியில் பார்க்கவும்.",Tamil,safe,safe_delivery
+"Arjun, aapka parcel PKG260843 aaj delivery ke liye nikal gaya hai. Official delivery app mein track karo.",Hinglish,safe,safe_delivery
+"Asha, Rs 500 receive chesukovadaniki ICICI Bank UPI collect request approve cheyyandi. UPI ID: meena8@okbank",Tenglish,scam,collect_request
+"అభినందనలు Arjun! లక్కీ డ్రాలో మీరు Rs 1,250 గెలిచారు. బహుమతి కోసం https://sbi-kyc.example/verify తెరవండి.",Telugu,scam,prize
+HDFC Bank security alert: account suspend hone se bachane ke liye abhi https://axis-update.example/login par sign in karo.,Hinglish,scam,lookalike_link
+"Priya, आपका पार्सल PKG260843 आज डिलीवरी के लिए निकला है। आधिकारिक डिलीवरी ऐप में स्थिति देखें।",Hindi,safe,safe_delivery
+உங்கள் Canara Bank OTP 390571. இது 5 நிமிடங்கள் செல்லுபடியாகும். இதை யாரிடமும் பகிர வேண்டாம்.,Tamil,safe,safe_otp
+"HDFC Bank refund Rs 5,000 ready. Adha receive panna indha UPI ID-kku processing fee anuppunga: meena8@okbank",Tanglish,scam,fake_refund
+Your HDFC Bank KYC expires today. Update it now at https://hdfc-secure.example/account or your account will be restricted.,English,scam,kyc_expiry
+"Axis Bank का Rs 2,000 रिफंड तैयार है। इसे पाने के लिए इस UPI ID पर प्रोसेसिंग फीस भेजें: meena8@okbank",Hindi,scam,fake_refund
+"Meena, మీ పార్సెల్ PKG260843 ఈరోజు డెలివరీకి బయలుదేరింది. అధికారిక డెలివరీ యాప్‌లో చూడండి.",Telugu,safe,safe_delivery
+"Arjun, unga parcel PKG482910 innikku delivery-ku vandhirukku. Official delivery app-la track pannunga.",Tanglish,safe,safe_delivery
+Unga SBI OTP 184206. Idhu 5 minutes valid. Indha code-ai yaar kittayum share pannaadheenga.,Tanglish,safe,safe_otp
+"అభినందనలు Ravi! లక్కీ డ్రాలో మీరు Rs 2,000 గెలిచారు. బహుమతి కోసం https://sbi-kyc.example/verify తెరవండి.",Telugu,scam,prize
+Canara Bank பாதுகாப்பு எச்சரிக்கை: கணக்கு நிறுத்தப்படாமல் இருக்க இப்போதே https://axis-update.example/login இல் உள்நுழையவும்.,Tamil,scam,lookalike_link
+"SBI ka Rs 1,250 refund ready hai. Receive karne ke liye is UPI ID par processing fee bhejo: ravi17@okbank",Hinglish,scam,fake_refund
+"SBI அறிவிப்பு: Kiranக்கு Rs 2,000 debited. தெரியாத பரிவர்த்தனை என்றால் அதிகாரப்பூர்வ செயலியில் சரிபார்க்கவும்.",Tamil,safe,safe_debit_credit
+"Canara Bank alert: Asha ki Rs 5,000 debited ayyayi. Teliyani transaction aithe official app lo check cheyyandi.",Tenglish,safe,safe_debit_credit
+HDFC Bank பாதுகாப்பு எச்சரிக்கை: கணக்கு நிறுத்தப்படாமல் இருக்க இப்போதே https://axis-update.example/login இல் உள்நுழையவும்.,Tamil,scam,lookalike_link
+మీ Axis Bank KYC ఈరోజు గడువు ముగుస్తుంది. ఖాతా పరిమితం కాకుండా ఉండేందుకు https://sbi-kyc.example/verifyలో వెంటనే అప్‌డేట్ చేయండి.,Telugu,scam,kyc_expiry
+"Asha, आपका पार्सल PKG260843 आज डिलीवरी के लिए निकला है। आधिकारिक डिलीवरी ऐप में स्थिति देखें।",Hindi,safe,safe_delivery
+"Ravi, Rs 1,250 பெற SBI UPI பணம் கோரும் கோரிக்கையை ஏற்கவும். UPI ID: meena8@okbank",Tamil,scam,collect_request
+"Arjun, mee parcel PKG735104 eeroju delivery kosam bayaluderindi. Official delivery app lo track cheyyandi.",Tenglish,safe,safe_delivery
+SBI alert: Asha ko Rs 500 debited hua. Pehchaan na ho toh official bank app mein check karo.,Hinglish,safe,safe_debit_credit
+అభినందనలు Ravi! లక్కీ డ్రాలో మీరు Rs 500 గెలిచారు. బహుమతి కోసం https://axis-update.example/login తెరవండి.,Telugu,scam,prize
+Canara Bank security alert: account suspend kakunda undalante ippude https://sbi-kyc.example/verify lo sign in cheyyandi.,Tenglish,scam,lookalike_link
+"Arjun, aapka parcel PKG735104 aaj delivery ke liye nikal gaya hai. Official delivery app mein track karo.",Hinglish,safe,safe_delivery
+"ICICI Bank alert: Kiran-kku Rs 2,000 credited aachu. Theriyadha transaction-na official app-la check pannunga.",Tanglish,safe,safe_debit_credit
+SBI security alert: account suspend aagama irukka ippo https://hdfc-secure.example/account-la sign in pannunga.,Tanglish,scam,lookalike_link
+"Asha, unga parcel PKG260843 innikku delivery-ku vandhirukku. Official delivery app-la track pannunga.",Tanglish,safe,safe_delivery
+Your ICICI Bank OTP is 627418. It is valid for 5 minutes. Never share this code with anyone.,English,safe,safe_otp
+आपकी HDFC Bank KYC आज समाप्त हो रही है। खाता बंद होने से बचाने के लिए अभी https://icici-reward.example/claim पर अपडेट करें।,Hindi,scam,kyc_expiry
+"Axis Bank வழங்கும் Rs 1,250 பணத்திருப்பம் தயாராக உள்ளது. பெற இந்த UPI IDக்கு செயலாக்கக் கட்டணம் அனுப்பவும்: meena8@okbank",Tamil,scam,fake_refund
+"Asha, aapka parcel PKG260843 aaj delivery ke liye nikal gaya hai. Official delivery app mein track karo.",Hinglish,safe,safe_delivery

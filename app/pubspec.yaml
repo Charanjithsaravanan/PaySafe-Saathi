@@ -1,0 +1,23 @@
+name: paysafe_saathi
+description: On-device UPI scam warning prototype.
+publish_to: none
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.7.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_tts: ^4.2.3
+  mobile_scanner: ^7.1.3
+  receive_sharing_intent: 1.8.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/brand/paysafe_saathi_logo.png
